@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Briefboard: collect client briefs, manage a delivery queue, and see what shipped.">
+  <title>Briefboard | Agency Workspace</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to workspace</a>
+<section id="auth" class="auth-shell" hidden aria-label="Account access">
+  <aside class="auth-brand"><img src="/mark.svg" width="48" height="48" alt=""><p class="kicker">Briefboard</p><h1>From brief<br>to delivery.</h1><p>One place for requests, review and delivery. A fictional agency workspace for exploring the workflow.</p><span class="auth-status">Local portfolio project</span></aside>
+  <div class="auth-main"><div id="auth-view" class="card auth-card"></div></div>
+</section>
+<div class="shell" id="app-shell" hidden>
+  <aside class="rail" aria-label="Workspace navigation">
+    <a class="brand" href="#overview" aria-label="Briefboard overview"><img src="/mark.svg" alt="" width="34" height="34"><span>Briefboard<span class="brand-dot">.</span></span></a>
+    <div class="workspace-label"><span class="workspace-avatar" aria-hidden="true">F</span><div><strong>Fieldwork Agency</strong><small>Sample workspace</small></div></div>
+    <p class="rail-label">Workspace</p>
+    <nav><a href="#overview" data-view="overview"><span class="nav-symbol" aria-hidden="true">▦</span> Overview</a><a href="#board" data-view="board"><span class="nav-symbol" aria-hidden="true">▥</span> Delivery board</a><a href="#insights" data-view="insights"><span class="nav-symbol" aria-hidden="true">▤</span> Insights</a></nav>
+    <p class="rail-label">Client workflow</p>
+    <nav><a href="#intake" data-view="intake"><span class="nav-symbol" aria-hidden="true">▧</span> Submit a brief</a></nav>
+    <p class="rail-label">Settings</p>
+  <nav><a href="#admin" data-view="admin" hidden><span class="nav-symbol" aria-hidden="true">▩</span> Admin</a><a href="#account" data-view="account"><span class="nav-symbol" aria-hidden="true">▣</span> My account</a></nav>
+  <div class="rail-footer"><span class="green-dot" aria-hidden="true"></span> <span id="who">Local workspace</span> <small id="who-role">Fictional client data</small></div>
+  </aside>
+  <div class="layout">
+    <header class="topbar"><p><span>Fieldwork Agency</span><span class="breadcrumb-sep" aria-hidden="true">/</span><strong id="crumb">Overview</strong></p><div class="top-actions"><button id="new" type="button" class="button primary"><span class="big-plus" aria-hidden="true">+</span> New brief</button><button id="logout" type="button" class="button">Sign out</button></div></header>
+    <main id="workspace" tabindex="-1">
+      <div id="view"><div class="card loading">Loading the workspace…</div></div>
+      <p id="notice" role="status" class="toast" hidden></p>
+    </main>
+  </div>
+</div>
+
+<dialog id="detail" aria-labelledby="detail-title">
+  <div class="dialog-frame">
+    <div class="dialog-top"><p class="kicker">Brief details</p><button type="button" class="close" id="close" aria-label="Close brief">×</button></div>
+    <div id="detail-body"></div>
+  </div>
+</dialog>
+</body>
+</html>

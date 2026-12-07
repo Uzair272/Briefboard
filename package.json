@@ -1,0 +1,15 @@
+{
+  "name": "briefboard",
+  "version": "3.0.0",
+  "private": true,
+  "description": "A local agency workspace for briefs, delivery checks and analytics.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "dev": "node src/server.js"
+  }
+}
